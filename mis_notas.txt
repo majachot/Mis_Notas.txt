@@ -1,0 +1,3 @@
+Esta semana aprendí a usar archivos en Java.
+Sería interesante automatizar tareas.
+Podría escribir un diario digital usando archivos.
